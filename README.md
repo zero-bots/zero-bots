@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://zerobots.network">
-    <img src="https://raw.githubusercontent.com/zero-bots/.github/main/assets/banner.svg" alt="ZeroBots — Zero bots. Real players." width="100%">
+    <img src="assets/banner.svg" alt="ZeroBots — Zero bots. Real players." width="100%">
   </a>
 </p>
 
@@ -36,13 +36,13 @@ uint8 score = IHumanScore(ZEROBOTS).scoreOf(user); // 0–100
 | Repo | What's inside |
 |---|---|
 | [`zerobots`](https://github.com/zero-bots/zerobots) | Smart contracts, web app, API and indexer |
-| [`.github`](https://github.com/zero-bots/.github) | Brand assets and community health files |
+| [`zero-bots`](https://github.com/zero-bots/zero-bots) | This profile and brand assets |
 
 ### For builders
 
 - 📖 Integrate HumanScore in minutes: [Developer guide](https://github.com/zero-bots/zerobots#-for-developers)
 - 🔌 REST: `GET https://zerobots.network/api/human/{address}`
-- 🐛 Found a bug? [Open an issue](https://github.com/zero-bots/zerobots/issues/new/choose) · 🔐 Security: see our [security policy](https://github.com/zero-bots/.github/blob/main/SECURITY.md)
+- 🐛 Found a bug? [Open an issue](https://github.com/zero-bots/zerobots/issues/new/choose) · 🔐 Security: see our [security policy](https://github.com/zero-bots/zerobots/blob/main/SECURITY.md)
 
 <p align="center">
   <sub>Built on BNB Chain · Points and badges are not tokens and have no cash value.</sub>
