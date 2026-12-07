@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://zerobots.network">
-    <img src="assets/banner.svg" alt="ZeroBots — Zero bots. Real players." width="100%">
+    <img src="assets/banner.png" alt="ZeroBots — Zero bots. Real players." width="100%">
   </a>
 </p>
 
