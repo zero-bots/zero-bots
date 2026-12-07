@@ -7,8 +7,8 @@
 <p align="center">
   <a href="https://zerobots.network"><img alt="Website" src="https://img.shields.io/badge/zerobots.network-C6FF3D?style=for-the-badge&logo=googlechrome&logoColor=0B0D10"></a>
   <a href="https://x.com/zero_bots"><img alt="X" src="https://img.shields.io/badge/@zero__bots-12161C?style=for-the-badge&logo=x&logoColor=F2F4F7"></a>
-  <a href="https://t.me/ZeroBots"><img alt="Telegram channel" src="https://img.shields.io/badge/Channel-12161C?style=for-the-badge&logo=telegram&logoColor=C6FF3D"></a>
-  <a href="https://t.me/ZeroBots_Chat"><img alt="Telegram group" src="https://img.shields.io/badge/Community-12161C?style=for-the-badge&logo=telegram&logoColor=C6FF3D"></a>
+  <a href="https://t.me/zerobots_news"><img alt="Telegram channel" src="https://img.shields.io/badge/Channel-12161C?style=for-the-badge&logo=telegram&logoColor=C6FF3D"></a>
+  <a href="https://t.me/zerobots_chat"><img alt="Telegram group" src="https://img.shields.io/badge/Community-12161C?style=for-the-badge&logo=telegram&logoColor=C6FF3D"></a>
 </p>
 
 ## Zero bots. Real players.
