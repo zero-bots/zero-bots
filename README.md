@@ -47,30 +47,30 @@ All verified on BscScan · live health check: [zerobots.network/status](https://
 
 | Contract | Role | Address |
 |---|---|---|
-| HumanScore | Answers isHuman / scoreOf for any dApp | [`0x1dAD223E98580A1742020Ae0BAD2F1b310D50D5B`](https://bscscan.com/address/0x1dAD223E98580A1742020Ae0BAD2F1b310D50D5B#code) |
-| HumanPass | Free soulbound pass, one per Agent ID | [`0x2D85b9baCEc167f6799250d5E146070470e8C831`](https://bscscan.com/address/0x2D85b9baCEc167f6799250d5E146070470e8C831#code) |
-| CheckIn | Daily on-chain check-in and streaks | [`0xa924da528090167a66aB5d896e867CF1Df940753`](https://bscscan.com/address/0xa924da528090167a66aB5d896e867CF1Df940753#code) |
-| QuestRegistry | Campaigns, tasks and points | [`0xf8096aE7AF38a20177552a8cf43661A685C7EAF3`](https://bscscan.com/address/0xf8096aE7AF38a20177552a8cf43661A685C7EAF3#code) |
-| Badges | Badges earned from quests | [`0x0d0834a3e58B86f44634fC234bc95f719C6afC7E`](https://bscscan.com/address/0x0d0834a3e58B86f44634fC234bc95f719C6afC7E#code) |
-| AgentIdVerifier | Reads Binance Agent ID ownership | [`0xBB11fEe62066A90B33B8FAd547cdF5C547712647`](https://bscscan.com/address/0xBB11fEe62066A90B33B8FAd547cdF5C547712647#code) |
+| HumanScore | Answers isHuman(user) and scoreOf(user) for any dApp on BNB Chain | [`0x1dAD223E98580A1742020Ae0BAD2F1b310D50D5B`](https://bscscan.com/address/0x1dAD223E98580A1742020Ae0BAD2F1b310D50D5B#code) |
+| HumanPass | Free soulbound pass, one per Binance Agent ID, never transferable | [`0x2D85b9baCEc167f6799250d5E146070470e8C831`](https://bscscan.com/address/0x2D85b9baCEc167f6799250d5E146070470e8C831#code) |
+| CheckIn | Daily on-chain check-in; streaks feed the HumanScore | [`0xa924da528090167a66aB5d896e867CF1Df940753`](https://bscscan.com/address/0xa924da528090167a66aB5d896e867CF1Df940753#code) |
+| QuestRegistry | Campaigns, tasks and points that any project can create | [`0xf8096aE7AF38a20177552a8cf43661A685C7EAF3`](https://bscscan.com/address/0xf8096aE7AF38a20177552a8cf43661A685C7EAF3#code) |
+| Badges | Badges earned by finishing quests and campaigns | [`0x0d0834a3e58B86f44634fC234bc95f719C6afC7E`](https://bscscan.com/address/0x0d0834a3e58B86f44634fC234bc95f719C6afC7E#code) |
+| AgentIdVerifier | Checks Binance Agent ID ownership on-chain (read only) | [`0xBB11fEe62066A90B33B8FAd547cdF5C547712647`](https://bscscan.com/address/0xBB11fEe62066A90B33B8FAd547cdF5C547712647#code) |
 
 ### Repositories
 
 | Repo | What's inside | Live |
 |---|---|---|
-| [`zerobots`](https://github.com/zero-bots/zerobots) | Smart contracts, web app, API and indexer | [zerobots.network](https://zerobots.network) |
-| [`fair-drop`](https://github.com/zero-bots/fair-drop) | Fair Drop, the open agentic web demo | [fairdrop.zerobots.network](https://fairdrop.zerobots.network) |
-| [`token-scout`](https://github.com/zero-bots/token-scout) | Token Scout, the Solana due-diligence agent | [scout.zerobots.network](https://scout.zerobots.network) |
-| [`launch-desk`](https://github.com/zero-bots/launch-desk) | Launch Desk, a Rovo agent for marketing launches | Atlassian Forge app |
-| [`zero-bots`](https://github.com/zero-bots/zero-bots) | This profile and brand assets | [github.com/zero-bots](https://github.com/zero-bots) |
+| [`zerobots`](https://github.com/zero-bots/zerobots) | Smart contracts (Solidity), Next.js web app, public API, indexer and agent network | [zerobots.network](https://zerobots.network) |
+| [`fair-drop`](https://github.com/zero-bots/fair-drop) | Fair Drop, an open agentic web demo that asks ZeroBots who is human | [fairdrop.zerobots.network](https://fairdrop.zerobots.network) |
+| [`token-scout`](https://github.com/zero-bots/token-scout) | Token Scout, a Solana token due-diligence agent with sourced numbers | [scout.zerobots.network](https://scout.zerobots.network) |
+| [`launch-desk`](https://github.com/zero-bots/launch-desk) | Launch Desk, a Rovo agent that turns a brief into a Jira launch plan | Atlassian Forge app |
+| [`zero-bots`](https://github.com/zero-bots/zero-bots) | This profile page and the ZeroBots brand assets | [github.com/zero-bots](https://github.com/zero-bots) |
 
 ### Links
 
 | | | |
 |---|---|---|
-| 🌐 **Website** | [zerobots.network](https://zerobots.network) · [App](https://zerobots.network/app) · [Real humans](https://zerobots.network/humans) | [Status](https://zerobots.network/status) · [Contracts](https://zerobots.network/contracts) |
-| 💬 **Community** | [X @zero_bots](https://x.com/zero_bots) · [Telegram channel](https://t.me/zerobots_news) · [Telegram group](https://t.me/zerobots_chat) | [Discord](https://discord.gg/PDwxmY8Bh) · [YouTube](https://www.youtube.com/@zero_bots) |
-| 🛠️ **Developers** | [Developer guide](https://github.com/zero-bots/zerobots#-for-developers) · [OpenAPI](https://zerobots.network/openapi.json) · [skill.md](https://zerobots.network/skill.md) | [llms.txt](https://zerobots.network/llms.txt) · [Agent network](https://zerobots.network/agentic) |
+| 🌐 **Website** | [zerobots.network](https://zerobots.network) · [App](https://zerobots.network/app) · [Real humans](https://zerobots.network/humans) · [Create a campaign](https://zerobots.network/create) | [Status](https://zerobots.network/status) · [Contracts](https://zerobots.network/contracts) · [Demo video](https://zerobots.network/demo) |
+| 💬 **Community** | [X @zero_bots](https://x.com/zero_bots) · [Telegram channel](https://t.me/zerobots_news) · [Telegram group](https://t.me/zerobots_chat) | [Discord](https://discord.gg/PDwxmY8Bh) · [YouTube](https://www.youtube.com/@zero_bots) · [Email](mailto:contact@zerobots.network) |
+| 🛠️ **Developers** | [Developer guide](https://github.com/zero-bots/zerobots#-for-developers) · [OpenAPI](https://zerobots.network/openapi.json) · [skill.md](https://zerobots.network/skill.md) | [llms.txt](https://zerobots.network/llms.txt) · [Agent network](https://zerobots.network/agentic) · [REST API](https://zerobots.network/api/human/0x7C31435E13391D793452a5F2ddeaFCf01aE885b6) |
 | ✉️ **Contact** | [contact@zerobots.network](mailto:contact@zerobots.network) · [Open an issue](https://github.com/zero-bots/zerobots/issues/new/choose) | [Security policy](https://github.com/zero-bots/zerobots/blob/main/SECURITY.md) |
 
 <p align="center">
