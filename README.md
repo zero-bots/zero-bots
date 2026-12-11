@@ -58,7 +58,7 @@ All verified on BscScan · live health check: [zerobots.network/status](https://
 
 | Repo | What's inside | Live |
 |---|---|---|
-| [`zerobots`](https://github.com/zero-bots/zerobots) | Smart contracts (Solidity), Next.js web app, public API, indexer and agent network | [zerobots.network](https://zerobots.network) |
+| [`zerobots`](https://github.com/zero-bots/zerobots) | Smart contracts (Solidity), Next.js web app, public REST API, indexer and agent network | [zerobots.network](https://zerobots.network) |
 | [`fair-drop`](https://github.com/zero-bots/fair-drop) | Fair Drop, an open agentic web demo that asks ZeroBots who is human | [fairdrop.zerobots.network](https://fairdrop.zerobots.network) |
 | [`token-scout`](https://github.com/zero-bots/token-scout) | Token Scout, a Solana token due-diligence agent with sourced numbers | [scout.zerobots.network](https://scout.zerobots.network) |
 | [`launch-desk`](https://github.com/zero-bots/launch-desk) | Launch Desk, a Rovo agent that turns a brief into a Jira launch plan | Atlassian Forge app |
@@ -68,7 +68,7 @@ All verified on BscScan · live health check: [zerobots.network/status](https://
 
 | | | |
 |---|---|---|
-| 🌐 **Website** | [zerobots.network](https://zerobots.network) · [App](https://zerobots.network/app) · [Real humans](https://zerobots.network/humans) · [Create a campaign](https://zerobots.network/create) | [Status](https://zerobots.network/status) · [Contracts](https://zerobots.network/contracts) · [Demo video](https://zerobots.network/demo) |
+| 🌐 **Website** | [zerobots.network](https://zerobots.network) · [App](https://zerobots.network/app) · [Real humans](https://zerobots.network/humans) · [Create a campaign](https://zerobots.network/create) · [For judges](https://zerobots.network/judges) | [Status](https://zerobots.network/status) · [Contracts](https://zerobots.network/contracts) · [Demo video](https://zerobots.network/demo) |
 | 💬 **Community** | [X @zero_bots](https://x.com/zero_bots) · [Telegram channel](https://t.me/zerobots_news) · [Telegram group](https://t.me/zerobots_chat) | [Discord](https://discord.gg/PDwxmY8Bh) · [YouTube](https://www.youtube.com/@zero_bots) · [Email](mailto:contact@zerobots.network) |
 | 🛠️ **Developers** | [Developer guide](https://github.com/zero-bots/zerobots#-for-developers) · [OpenAPI](https://zerobots.network/openapi.json) · [skill.md](https://zerobots.network/skill.md) | [llms.txt](https://zerobots.network/llms.txt) · [Agent network](https://zerobots.network/agentic) · [REST API](https://zerobots.network/api/human/0x7C31435E13391D793452a5F2ddeaFCf01aE885b6) |
 | ✉️ **Contact** | [contact@zerobots.network](mailto:contact@zerobots.network) · [Open an issue](https://github.com/zero-bots/zerobots/issues/new/choose) | [Security policy](https://github.com/zero-bots/zerobots/blob/main/SECURITY.md) |
