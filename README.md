@@ -22,24 +22,24 @@ uint8 score = IHumanScore(ZEROBOTS).scoreOf(user); // 0–100
 
 ### What we build
 
-| | | |
-|---|---|---|
-| 🛡️ **Agent ID gate** | Wallets without an Agent ID are blocked and counted. No captchas, no KYC forms. | [Try it →](https://zerobots.network/app) |
-| 🎫 **Human Pass** | A free, soulbound NFT. One wallet, one pass. | [Mint →](https://zerobots.network/app#pass) |
-| 🎯 **Quests & campaigns** | Hold-NFT, hold-token, use-dApp and check-in-streak tasks. Any project can launch its own. | [Quests →](https://zerobots.network/app#quests) |
-| 🧮 **HumanScore** | A public 0–100 score on-chain that any contract or app can read. | [API →](https://zerobots.network/openapi.json) |
-| 🌐 **Ecosystem Quest** | Collect badges from other BNB Chain projects, verified fully on-chain. | [Explore →](https://zerobots.network/app#explorer) |
-| 📤 **Clean exports** | Real-player lists as CSV + Merkle root, ready for a fair airdrop. | [Create →](https://zerobots.network/create) |
+| | |
+|---|---|
+| 🛡️&nbsp;**[Agent&nbsp;ID&nbsp;gate](https://zerobots.network/app)** | Wallets without an Agent ID are blocked and counted. No captchas, no KYC forms. |
+| 🎫&nbsp;**[Human&nbsp;Pass](https://zerobots.network/app#pass)** | A free, soulbound NFT. One wallet, one pass. |
+| 🎯&nbsp;**[Quests&nbsp;&&nbsp;campaigns](https://zerobots.network/app#quests)** | Hold-NFT, hold-token, use-dApp and check-in-streak tasks. Any project can launch its own. |
+| 🧮&nbsp;**[HumanScore](https://zerobots.network/openapi.json)** | A public 0–100 score on-chain that any contract or app can read. |
+| 🌐&nbsp;**[Ecosystem&nbsp;Quest](https://zerobots.network/app#explorer)** | Collect badges from other BNB Chain projects, verified fully on-chain. |
+| 📤&nbsp;**[Clean&nbsp;exports](https://zerobots.network/create)** | Real-player lists as CSV + Merkle root, ready for a fair airdrop. |
 
 ### Live products
 
 | Product | What it does | Link |
 |---|---|---|
-| 🚀 **[ZeroBots app](https://zerobots.network/app)** | Human Pass, daily on-chain check-in, quests and badges. Live on BNB Chain mainnet. | [zerobots.network/app](https://zerobots.network/app) |
-| 🤖 **[ZeroBots Agentic](https://zerobots.network/agentic)** | Check whether any wallet is a real person, or ask the free AI assistant. Agents add ZeroBots with one line in their tools. | [zerobots.network/agentic](https://zerobots.network/agentic) |
-| 🪂 **[Fair Drop](https://fairdrop.zerobots.network)** | Demo airdrop site whose assistant asks ZeroBots which wallets are human. | [fairdrop.zerobots.network](https://fairdrop.zerobots.network) |
-| 🔎 **[Token Scout](https://scout.zerobots.network)** | Solana token due-diligence agent. Every number in the memo links to its source. | [scout.zerobots.network](https://scout.zerobots.network) |
-| 🎬 **[Demo video](https://zerobots.network/demo)** | ZeroBots in 65 seconds. | [Watch](https://zerobots.network/demo) · [YouTube](https://www.youtube.com/@zero_bots) |
+| 🚀&nbsp;**[ZeroBots&nbsp;app](https://zerobots.network/app)** | Human Pass, daily on-chain check-in, quests and badges. Live on BNB Chain mainnet. | [zerobots.network/app](https://zerobots.network/app) |
+| 🤖&nbsp;**[ZeroBots&nbsp;Agentic](https://zerobots.network/agentic)** | Check whether any wallet is a real person, or ask the free AI assistant. Agents add ZeroBots with one line in their tools. | [zerobots.network/agentic](https://zerobots.network/agentic) |
+| 🪂&nbsp;**[Fair&nbsp;Drop](https://fairdrop.zerobots.network)** | Demo airdrop site whose assistant asks ZeroBots which wallets are human. | [fairdrop.zerobots.network](https://fairdrop.zerobots.network) |
+| 🔎&nbsp;**[Token&nbsp;Scout](https://scout.zerobots.network)** | Solana token due-diligence agent. Every number in the memo links to its source. | [scout.zerobots.network](https://scout.zerobots.network) |
+| 🎬&nbsp;**[Demo&nbsp;video](https://zerobots.network/demo)** | ZeroBots in 65 seconds. | [Watch](https://zerobots.network/demo) · [YouTube](https://www.youtube.com/@zero_bots) |
 
 ### Contracts on BNB Chain mainnet
 
@@ -58,20 +58,20 @@ All verified on BscScan · live health check: [zerobots.network/status](https://
 
 | Repo | What's inside | Live |
 |---|---|---|
-| [`zerobots`](https://github.com/zero-bots/zerobots) | Smart contracts (Solidity), Next.js web app, public REST API, indexer and agent network | [zerobots.network](https://zerobots.network) |
-| [`fair-drop`](https://github.com/zero-bots/fair-drop) | Fair Drop, an open agentic web demo that asks ZeroBots who is human | [fairdrop.zerobots.network](https://fairdrop.zerobots.network) |
-| [`token-scout`](https://github.com/zero-bots/token-scout) | Token Scout, a Solana token due-diligence agent with sourced numbers | [scout.zerobots.network](https://scout.zerobots.network) |
-| [`launch-desk`](https://github.com/zero-bots/launch-desk) | Launch Desk, a Rovo agent that turns a brief into a Jira launch plan | Atlassian Forge app |
-| [`zero-bots`](https://github.com/zero-bots/zero-bots) | This profile page and the ZeroBots brand assets | [github.com/zero-bots](https://github.com/zero-bots) |
+| [<code>zerobots</code>](https://github.com/zero-bots/zerobots) | Smart contracts (Solidity), Next.js web app, public REST API, indexer and agent network | [zerobots.network](https://zerobots.network) |
+| [<code>fair&#8209;drop</code>](https://github.com/zero-bots/fair-drop) | Fair Drop, an open agentic web demo that asks ZeroBots who is human | [fairdrop.zerobots.network](https://fairdrop.zerobots.network) |
+| [<code>token&#8209;scout</code>](https://github.com/zero-bots/token-scout) | Token Scout, a Solana token due-diligence agent with sourced numbers | [scout.zerobots.network](https://scout.zerobots.network) |
+| [<code>launch&#8209;desk</code>](https://github.com/zero-bots/launch-desk) | Launch Desk, a Rovo agent that turns a brief into a Jira launch plan | Atlassian Forge app |
+| [<code>zero&#8209;bots</code>](https://github.com/zero-bots/zero-bots) | This profile page and the ZeroBots brand assets | [github.com/zero-bots](https://github.com/zero-bots) |
 
 ### Links
 
 | | | |
 |---|---|---|
-| 🌐 **Website** | [zerobots.network](https://zerobots.network) · [App](https://zerobots.network/app) · [Real humans](https://zerobots.network/humans) · [Create a campaign](https://zerobots.network/create) · [For judges](https://zerobots.network/judges) | [Status](https://zerobots.network/status) · [Contracts](https://zerobots.network/contracts) · [Demo video](https://zerobots.network/demo) |
-| 💬 **Community** | [X @zero_bots](https://x.com/zero_bots) · [Telegram channel](https://t.me/zerobots_news) · [Telegram group](https://t.me/zerobots_chat) | [Discord](https://discord.gg/PDwxmY8Bh) · [YouTube](https://www.youtube.com/@zero_bots) · [Email](mailto:contact@zerobots.network) |
-| 🛠️ **Developers** | [Developer guide](https://github.com/zero-bots/zerobots#-for-developers) · [OpenAPI](https://zerobots.network/openapi.json) · [skill.md](https://zerobots.network/skill.md) | [llms.txt](https://zerobots.network/llms.txt) · [Agent network](https://zerobots.network/agentic) · [REST API](https://zerobots.network/api/human/0x7C31435E13391D793452a5F2ddeaFCf01aE885b6) |
-| ✉️ **Contact** | [contact@zerobots.network](mailto:contact@zerobots.network) · [Open an issue](https://github.com/zero-bots/zerobots/issues/new/choose) | [Security policy](https://github.com/zero-bots/zerobots/blob/main/SECURITY.md) |
+| 🌐&nbsp;**Website** | [zerobots.network](https://zerobots.network) · [App](https://zerobots.network/app) · [Real humans](https://zerobots.network/humans) · [Create a campaign](https://zerobots.network/create) · [For judges](https://zerobots.network/judges) | [Status](https://zerobots.network/status) · [Contracts](https://zerobots.network/contracts) · [Demo video](https://zerobots.network/demo) |
+| 💬&nbsp;**Community** | [X @zero_bots](https://x.com/zero_bots) · [Telegram channel](https://t.me/zerobots_news) · [Telegram group](https://t.me/zerobots_chat) | [Discord](https://discord.gg/PDwxmY8Bh) · [YouTube](https://www.youtube.com/@zero_bots) · [Email](mailto:contact@zerobots.network) |
+| 🛠️&nbsp;**Developers** | [Developer guide](https://github.com/zero-bots/zerobots#-for-developers) · [OpenAPI](https://zerobots.network/openapi.json) · [skill.md](https://zerobots.network/skill.md) | [llms.txt](https://zerobots.network/llms.txt) · [Agent network](https://zerobots.network/agentic) · [REST API](https://zerobots.network/api/human/0x7C31435E13391D793452a5F2ddeaFCf01aE885b6) |
+| ✉️&nbsp;**Contact** | [contact@zerobots.network](mailto:contact@zerobots.network) · [Open an issue](https://github.com/zero-bots/zerobots/issues/new/choose) | [Security policy](https://github.com/zero-bots/zerobots/blob/main/SECURITY.md) |
 
 <p align="center">
   <sub>Built on BNB Chain by the ZeroBots developer · Points and badges are not tokens and have no cash value.</sub>
