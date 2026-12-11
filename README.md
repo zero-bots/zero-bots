@@ -26,7 +26,7 @@ uint8 score = IHumanScore(ZEROBOTS).scoreOf(user); // 0–100
 |---|---|
 | 🛡️&nbsp;**[Agent&nbsp;ID&nbsp;gate](https://zerobots.network/app)** | Wallets without an Agent ID are blocked and counted. No captchas, no KYC forms. |
 | 🎫&nbsp;**[Human&nbsp;Pass](https://zerobots.network/app#pass)** | A free, soulbound NFT. One wallet, one pass. |
-| 🎯&nbsp;**[Quests&nbsp;&&nbsp;campaigns](https://zerobots.network/app#quests)** | Hold-NFT, hold-token, use-dApp and check-in-streak tasks. Any project can launch its own. |
+| 🎯&nbsp;**[Quests&nbsp;&&nbsp;campaigns](https://zerobots.network/app#quests)** | Hold-NFT, hold-token, use-dApp and check-in-streak tasks. Any project can launch its own campaign in minutes. |
 | 🧮&nbsp;**[HumanScore](https://zerobots.network/openapi.json)** | A public 0–100 score on-chain that any contract or app can read. |
 | 🌐&nbsp;**[Ecosystem&nbsp;Quest](https://zerobots.network/app#explorer)** | Collect badges from other BNB Chain projects, verified fully on-chain. |
 | 📤&nbsp;**[Clean&nbsp;exports](https://zerobots.network/create)** | Real-player lists as CSV + Merkle root, ready for a fair airdrop. |
