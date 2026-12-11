@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://zerobots.network/status"><img alt="Live on-chain count" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fzerobots.network%2Fapi%2Fstatus&query=%24.checks%5B%3F(%40.name%3D%3D'Public%20API%20reads')%5D.detail&label=live%20on%20BNB%20Chain&labelColor=12161C&color=1E2A10&style=flat-square&cacheSeconds=3600"></a>
+  <a href="https://zerobots.network/status"><img alt="Live on-chain count" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fzerobots.network%2Fapi%2Fstatus&query=%24.checks%5B2%5D.detail&label=live%20on%20BNB%20Chain&labelColor=12161C&color=1E2A10&style=flat-square&cacheSeconds=3600"></a>
   <a href="https://zerobots.network/contracts"><img alt="Contracts" src="https://img.shields.io/badge/contracts-verified_on_BscScan-1E2A10?style=flat-square&labelColor=12161C"></a>
   <a href="https://github.com/zero-bots/zerobots/blob/main/LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-1E2A10?style=flat-square&labelColor=12161C"></a>
 </p>
