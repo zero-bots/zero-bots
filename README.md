@@ -39,6 +39,8 @@ uint8 score = IHumanScore(ZEROBOTS).scoreOf(user); // 0–100
 | 🤖&nbsp;**[ZeroBots&nbsp;Agentic](https://zerobots.network/agentic)** | Check whether any wallet is a real person, or ask the free AI assistant. Agents add ZeroBots with one line in their tools. | [zerobots.network/agentic](https://zerobots.network/agentic) |
 | 🪂&nbsp;**[Fair&nbsp;Drop](https://fairdrop.zerobots.network)** | Demo airdrop site whose assistant asks ZeroBots which wallets are human. | [fairdrop.zerobots.network](https://fairdrop.zerobots.network) |
 | 🔎&nbsp;**[Token&nbsp;Scout](https://scout.zerobots.network)** | Solana token due-diligence agent. Every number in the memo links to its source. | [scout.zerobots.network](https://scout.zerobots.network) |
+| 🧾&nbsp;**[Swap&nbsp;Receipt](https://receipt.zerobots.network)** | What your Solana swaps really cost: price vs market, fees, Jito tips and sandwich checks, with sources. | [receipt.zerobots.network](https://receipt.zerobots.network) |
+| 🤝&nbsp;**[Vouchbook](https://vouchbook.zerobots.network)** | A human web of trust on Gno.land: bots are cheap, humans who vouch for each other are not. | [vouchbook.zerobots.network](https://vouchbook.zerobots.network) |
 | 🎬&nbsp;**[Demo&nbsp;Video](https://zerobots.network/demo)** | ZeroBots in 65 seconds. | [Watch](https://zerobots.network/demo) · [YouTube](https://www.youtube.com/@zero_bots) |
 
 ### Contracts on BNB Chain mainnet
@@ -61,6 +63,8 @@ All verified on BscScan · live health check: [zerobots.network/status](https://
 | [<code>zerobots</code>](https://github.com/zero-bots/zerobots) | Smart contracts (Solidity), Next.js web app, public REST API, indexer and agent network | [zerobots.network](https://zerobots.network) |
 | [<code>fair&#8209;drop</code>](https://github.com/zero-bots/fair-drop) | Fair Drop, an open agentic web demo that asks ZeroBots who is human | [fairdrop.zerobots.network](https://fairdrop.zerobots.network) |
 | [<code>token&#8209;scout</code>](https://github.com/zero-bots/token-scout) | Token Scout, a Solana token due-diligence agent with sourced numbers | [scout.zerobots.network](https://scout.zerobots.network) |
+| [<code>swap&#8209;receipt</code>](https://github.com/zero-bots/swap-receipt) | Swap Receipt, the real cost of Solana swaps with CoinGecko data | [receipt.zerobots.network](https://receipt.zerobots.network) |
+| [<code>vouchbook</code>](https://github.com/zero-bots/vouchbook) | Vouchbook, a human web of trust realm on Gno.land | [vouchbook.zerobots.network](https://vouchbook.zerobots.network) |
 | [<code>launch&#8209;desk</code>](https://github.com/zero-bots/launch-desk) | Launch Desk, a Rovo agent that turns a brief into a Jira launch plan | Atlassian Forge app |
 | [<code>zero&#8209;bots</code>](https://github.com/zero-bots/zero-bots) | This profile page and the ZeroBots brand assets | [github.com/zero-bots](https://github.com/zero-bots) |
 
