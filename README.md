@@ -24,22 +24,22 @@ uint8 score = IHumanScore(ZEROBOTS).scoreOf(user); // 0–100
 
 | | |
 |---|---|
-| 🛡️&nbsp;**[Agent&nbsp;ID&nbsp;gate](https://zerobots.network/app)** | Wallets without an Agent ID are blocked and counted. No captchas, no KYC forms. |
+| 🛡️&nbsp;**[Agent&nbsp;ID&nbsp;Gate](https://zerobots.network/app)** | Wallets without an Agent ID are blocked and counted. No captchas, no KYC forms. |
 | 🎫&nbsp;**[Human&nbsp;Pass](https://zerobots.network/app#pass)** | A free, soulbound NFT. One wallet, one pass. |
-| 🎯&nbsp;**[Quests&nbsp;&&nbsp;campaigns](https://zerobots.network/app#quests)** | Hold-NFT, hold-token, use-dApp and check-in-streak tasks. Any project can launch its own campaign in minutes. |
+| 🎯&nbsp;**[Quests&nbsp;&&nbsp;Campaigns](https://zerobots.network/app#quests)** | Hold-NFT, hold-token, use-dApp and check-in-streak tasks. Any project can launch its own campaign in minutes. |
 | 🧮&nbsp;**[HumanScore](https://zerobots.network/openapi.json)** | A public 0–100 score on-chain that any contract or app can read. |
 | 🌐&nbsp;**[Ecosystem&nbsp;Quest](https://zerobots.network/app#explorer)** | Collect badges from other BNB Chain projects, verified fully on-chain. |
-| 📤&nbsp;**[Clean&nbsp;exports](https://zerobots.network/create)** | Real-player lists as CSV + Merkle root, ready for a fair airdrop. |
+| 📤&nbsp;**[Clean&nbsp;Exports](https://zerobots.network/create)** | Real-player lists as CSV + Merkle root, ready for a fair airdrop. |
 
 ### Live products
 
 | Product | What it does | Link |
 |---|---|---|
-| 🚀&nbsp;**[ZeroBots&nbsp;app](https://zerobots.network/app)** | Human Pass, daily on-chain check-in, quests and badges. Live on BNB Chain mainnet. | [zerobots.network/app](https://zerobots.network/app) |
+| 🚀&nbsp;**[ZeroBots&nbsp;App](https://zerobots.network/app)** | Human Pass, daily on-chain check-in, quests and badges. Live on BNB Chain mainnet. | [zerobots.network/app](https://zerobots.network/app) |
 | 🤖&nbsp;**[ZeroBots&nbsp;Agentic](https://zerobots.network/agentic)** | Check whether any wallet is a real person, or ask the free AI assistant. Agents add ZeroBots with one line in their tools. | [zerobots.network/agentic](https://zerobots.network/agentic) |
 | 🪂&nbsp;**[Fair&nbsp;Drop](https://fairdrop.zerobots.network)** | Demo airdrop site whose assistant asks ZeroBots which wallets are human. | [fairdrop.zerobots.network](https://fairdrop.zerobots.network) |
 | 🔎&nbsp;**[Token&nbsp;Scout](https://scout.zerobots.network)** | Solana token due-diligence agent. Every number in the memo links to its source. | [scout.zerobots.network](https://scout.zerobots.network) |
-| 🎬&nbsp;**[Demo&nbsp;video](https://zerobots.network/demo)** | ZeroBots in 65 seconds. | [Watch](https://zerobots.network/demo) · [YouTube](https://www.youtube.com/@zero_bots) |
+| 🎬&nbsp;**[Demo&nbsp;Video](https://zerobots.network/demo)** | ZeroBots in 65 seconds. | [Watch](https://zerobots.network/demo) · [YouTube](https://www.youtube.com/@zero_bots) |
 
 ### Contracts on BNB Chain mainnet
 
@@ -68,10 +68,10 @@ All verified on BscScan · live health check: [zerobots.network/status](https://
 
 | | | |
 |---|---|---|
-| 🌐&nbsp;**Website** | [zerobots.network](https://zerobots.network) · [App](https://zerobots.network/app) · [Real humans](https://zerobots.network/humans) · [Create a campaign](https://zerobots.network/create) · [For judges](https://zerobots.network/judges) | [Status](https://zerobots.network/status) · [Contracts](https://zerobots.network/contracts) · [Demo video](https://zerobots.network/demo) |
-| 💬&nbsp;**Community** | [X @zero_bots](https://x.com/zero_bots) · [Telegram channel](https://t.me/zerobots_news) · [Telegram group](https://t.me/zerobots_chat) | [Discord](https://discord.gg/PDwxmY8Bh) · [YouTube](https://www.youtube.com/@zero_bots) · [Email](mailto:contact@zerobots.network) |
-| 🛠️&nbsp;**Developers** | [Developer guide](https://github.com/zero-bots/zerobots#-for-developers) · [OpenAPI](https://zerobots.network/openapi.json) · [skill.md](https://zerobots.network/skill.md) | [llms.txt](https://zerobots.network/llms.txt) · [Agent network](https://zerobots.network/agentic) · [REST API](https://zerobots.network/api/human/0x7C31435E13391D793452a5F2ddeaFCf01aE885b6) |
-| ✉️&nbsp;**Contact** | [contact@zerobots.network](mailto:contact@zerobots.network) · [Open an issue](https://github.com/zero-bots/zerobots/issues/new/choose) | [Security policy](https://github.com/zero-bots/zerobots/blob/main/SECURITY.md) |
+| 🌐&nbsp;**Website** | [zerobots.network](https://zerobots.network) · [App](https://zerobots.network/app) · [Real Humans](https://zerobots.network/humans) · [Create a Campaign](https://zerobots.network/create) · [For Judges](https://zerobots.network/judges) | [Status](https://zerobots.network/status) · [Contracts](https://zerobots.network/contracts) · [Demo Video](https://zerobots.network/demo) |
+| 💬&nbsp;**Community** | [X @zero_bots](https://x.com/zero_bots) · [Telegram Channel](https://t.me/zerobots_news) · [Telegram Group](https://t.me/zerobots_chat) | [Discord](https://discord.gg/PDwxmY8Bh) · [YouTube](https://www.youtube.com/@zero_bots) · [Email](mailto:contact@zerobots.network) |
+| 🛠️&nbsp;**Developers** | [Developer Guide](https://github.com/zero-bots/zerobots#-for-developers) · [OpenAPI](https://zerobots.network/openapi.json) · [skill.md](https://zerobots.network/skill.md) | [llms.txt](https://zerobots.network/llms.txt) · [Agent Network](https://zerobots.network/agentic) · [REST API](https://zerobots.network/api/human/0x7C31435E13391D793452a5F2ddeaFCf01aE885b6) |
+| ✉️&nbsp;**Contact** | [contact@zerobots.network](mailto:contact@zerobots.network) · [Open an Issue](https://github.com/zero-bots/zerobots/issues/new/choose) | [Security Policy](https://github.com/zero-bots/zerobots/blob/main/SECURITY.md) |
 
 <p align="center">
   <sub>Built on BNB Chain by the ZeroBots developer · Points and badges are not tokens and have no cash value.</sub>
