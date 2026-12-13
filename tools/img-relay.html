@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><title>img relay</title><body style="background:#0B0E11;color:#C6FF3D;font:14px monospace">relay
+<script>
+// Fetches brand images (CORS) and posts them to the opener window. Used to set ZeroBots page images.
+// ?i=name|url|mode|frac  (mode: raw or avatar = 1080 square dark bg with the image centred)
+(async()=>{const q=new URLSearchParams(location.search);const out=[];
+for(const s of q.getAll('i')){const [name,url,mode,frac]=s.split('|');let b=await fetch(url).then(r=>r.blob());
+if(mode==='avatar'){const im=await createImageBitmap(b);const S=1080,c=new OffscreenCanvas(S,S),x=c.getContext('2d');x.fillStyle='#0B0E11';x.fillRect(0,0,S,S);const k=(+frac||0.56)*S/Math.max(im.width,im.height);const w=im.width*k,h=im.height*k;x.drawImage(im,(S-w)/2,(S-h)/2,w,h);b=await c.convertToBlob({type:'image/png'});}
+const buf=await b.arrayBuffer();if(window.opener)window.opener.postMessage({zbimg:1,name,type:'image/png',buf},'*',[buf]);out.push(name+' '+b.size);}
+document.body.textContent='sent: '+out.join(', ');})();
+</script>
